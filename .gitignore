@@ -1,0 +1,6 @@
+# 各子目录下的 vendored 依赖与 Python 字节码
+**/python/
+**/__pycache__/
+
+*.py[cod]
+*$py.class
